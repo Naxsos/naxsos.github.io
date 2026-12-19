@@ -105,6 +105,10 @@ svg { fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round
 .brand h1 a:hover { text-decoration: underline; text-decoration-thickness: 1.5px; text-underline-offset: 4px; }
 .brand p { margin: 7px 0 0; color: var(--ink-soft); font-size: 13px; text-wrap: pretty; }
 
+.panel-foot { flex: none; padding: 8px 20px 11px; border-top: 1px solid var(--line); font-size: 12px; color: var(--ink-faint); }
+.panel-foot a { color: var(--ink-faint); text-decoration: none; }
+.panel-foot a:hover { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; }
+
 .search {
   position: relative; margin: 14px 12px 12px;
   display: flex; align-items: center;
@@ -250,6 +254,7 @@ svg { fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round
   .topics-toggle svg { width: 16px; height: 16px; transition: transform .2s; }
   .topics-toggle[aria-expanded="true"] svg { transform: rotate(180deg); }
   .topics ul { display: none; max-height: 46vh; border-top: 1px solid var(--line); }
+  .panel-foot { padding: 6px 18px 9px; font-size: 11.5px; }
   .topics-toggle[aria-expanded="true"] + ul { display: block; }
   .minimap { display: none; }
   .label { font-size: 9.5px; padding: 4px 9px 4px 7px; gap: 6px; letter-spacing: .07em; }

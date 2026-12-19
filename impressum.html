@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Legal Notice & Privacy · Theresa Geber</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#f7f4ec">
+<script>
+  (function () {
+    var t = null;
+    try { t = localStorage.getItem('mind-theme'); } catch (e) {}
+    if (t !== 'light' && t !== 'dark') t = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    document.documentElement.dataset.theme = t;
+  })();
+</script>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23f7f4ec'/%3E%3Cpath d='M9 10l7 6 8-5M16 16l-2 8' stroke='%232c3536' stroke-width='2' fill='none' stroke-linecap='round'/%3E%3Ccircle cx='9' cy='10' r='3' fill='%23f6c443'/%3E%3Ccircle cx='24' cy='11' r='3' fill='%2346c676'/%3E%3Ccircle cx='14' cy='24' r='3' fill='%230091fb'/%3E%3Ccircle cx='16' cy='16' r='3.5' fill='%232c3536'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+<style>
+  /* the map page locks scrolling; this page is ordinary reading */
+  html, body { height: auto; }
+  body {
+    overflow: auto;
+    background-image: radial-gradient(var(--dot) 1px, transparent 1.2px);
+    background-size: 22px 22px;
+  }
+  .legal {
+    max-width: 640px;
+    margin: clamp(18px, 6vh, 64px) auto;
+    padding: 32px clamp(22px, 5vw, 44px) 36px;
+    background: var(--panel);
+    -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    font-size: 15.5px; line-height: 1.6;
+  }
+  .back {
+    display: inline-flex; align-items: center; gap: 6px;
+    color: var(--ink-soft); font-size: 13.5px; text-decoration: none;
+  }
+  .back:hover { color: var(--ink); }
+  .back svg { width: 16px; height: 16px; }
+  .legal h1 { margin: 18px 0 2px; font: 500 38px/1.1 var(--font-display); letter-spacing: -.015em; }
+  .legal .sub { margin: 0 0 26px; color: var(--ink-soft); font-size: 13.5px; }
+  .legal h1.part { margin-top: 44px; padding-top: 32px; border-top: 1px solid var(--line); font-size: 30px; scroll-margin-top: 16px; }
+  .legal .jump { margin: -14px 0 6px; font-size: 13.5px; color: var(--ink-soft); }
+  .legal code { font: 13px ui-monospace, SFMono-Regular, Menlo, monospace; padding: 1px 5px; border-radius: 4px; background: var(--line); }
+  .legal h2 {
+    margin: 28px 0 6px;
+    font-size: 11.5px; font-weight: 650; letter-spacing: .1em; text-transform: uppercase;
+    color: var(--ink-soft);
+  }
+  .legal p, .legal address { margin: 0 0 10px; font-style: normal; text-wrap: pretty; }
+  .legal a { color: inherit; text-decoration-color: var(--marker); text-decoration-thickness: 2px; text-underline-offset: 3px; }
+  .legal hr { border: 0; border-top: 1px solid var(--line); margin: 28px 0 0; }
+  .legal small { color: var(--ink-faint); font-size: 12.5px; }
+</style>
+</head>
+<body>
+
+<main class="legal">
+  <a class="back" href="./">
+    <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M12 5l-5 5 5 5"/></svg>
+    Back to the map
+  </a>
+
+  <h1>Legal Notice</h1>
+  <p class="sub">Impressum · Information pursuant to § 5 DDG and § 18 (2) MStV (German law)</p>
+  <p class="jump">Looking for privacy information? <a href="#privacy">Privacy Policy</a></p>
+
+  <h2>Provider</h2>
+  <address>
+    Theresa Geber<br>
+    Schleißheimer Str. 29<br>
+    85748 München<br>
+    Germany
+  </address>
+
+  <h2>Contact</h2>
+  <p>Email: <a href="mailto:contact@theresageber.com">contact@theresageber.com</a></p>
+
+  <h2>Responsible for the content</h2>
+  <p>Theresa Geber, address as above</p>
+
+  <h2>Copyright</h2>
+  <p>I created the mind map, the drawings and the texts on this website myself, and they are protected by copyright. Sharing the link is very welcome. Any other copying or use beyond what copyright law allows needs my permission.</p>
+
+  <h1 class="part" id="privacy">Privacy Policy</h1>
+  <p class="sub">Information pursuant to Art. 13 GDPR</p>
+
+  <h2>Who is responsible</h2>
+  <p>Theresa Geber, contact details as above.</p>
+
+  <h2>In short</h2>
+  <p>This website uses no cookies, no analytics or tracking, no external fonts and no third-party scripts. It has no forms and no user accounts. I do not collect any personal data myself.</p>
+
+  <h2>Hosting on GitHub Pages</h2>
+  <p>This website is hosted on GitHub Pages, a service of GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA. When you open the site, GitHub processes your IP address and technical data such as your browser, the time of access and the page requested. GitHub needs this to deliver the site and to keep the service secure, and may keep it in server logs. I have no access to these logs.</p>
+  <p>The legal basis is Art. 6 (1) (f) GDPR: my legitimate interest in delivering this website reliably and securely. GitHub may process data in the USA. GitHub is certified under the EU-U.S. Data Privacy Framework, for which the European Commission has issued an adequacy decision (Art. 45 GDPR). For details, see the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener">GitHub Privacy Statement</a>.</p>
+
+  <h2>Light and dark mode</h2>
+  <p>If you switch between light and dark mode, your choice is saved in your browser's local storage (key <code>mind-theme</code>) so the map looks the same on your next visit. This setting stays on your device and is never sent to me or anyone else. You can delete it at any time in your browser settings. Saving it is strictly necessary for the function you asked for (§ 25 (2) no. 2 TDDDG).</p>
+
+  <h2>Contacting me by email</h2>
+  <p>If you email me, I use your email address and message only to reply to you. The legal basis is Art. 6 (1) (f) GDPR, my legitimate interest in answering your request. I delete the email once it is no longer needed, unless I am legally required to keep it.</p>
+
+  <h2>Your rights</h2>
+  <p>You have the right to access your personal data (Art. 15 GDPR), to have it corrected (Art. 16) or deleted (Art. 17), to restrict its processing (Art. 18), to data portability (Art. 20), and to object to processing based on legitimate interests (Art. 21). To use these rights, email me.</p>
+  <p>You also have the right to complain to a data protection supervisory authority. The authority responsible for me is the Bayerisches Landesamt für Datenschutzaufsicht (BayLDA), Promenade 18, 91522 Ansbach, Germany.</p>
+
+  <hr>
+  <p><small>Last updated: December 2026</small></p>
+</main>
+
+</body>
+</html>
